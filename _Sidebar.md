@@ -1,6 +1,6 @@
 - [[Home]]
 <details>
-<summary><ul><li>[[Next Release]]</li></ul></summary>
+<summary>[[Next Release]]</summary>
 <ul>
 <li>[[Home]]</li>
 <li>[[Next Release]]</li>
