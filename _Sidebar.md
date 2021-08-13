@@ -17,6 +17,6 @@
 - [[Lotus theme]]
 - [[Handlebars helpers]]
 - [[Snippets]]
-    - [[Buttons|snippets/Snippets-Buttons]]
+    - [Buttons](snippets/Snippets-Buttons)
     - [[Details Cards|snippets/Details-Cards]]
     - [[Footer Banner|snippets/Footer-Banner]]
