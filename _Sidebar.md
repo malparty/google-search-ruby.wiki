@@ -1,6 +1,6 @@
-[[Home]]
-[[Next Release]]
+- [[Home]]
+- [[Next Release]]
 <details>
-    [[Home]]
-    [[Next Release]]
+    - [[Home]]
+    - [[Next Release]]
 </details>
